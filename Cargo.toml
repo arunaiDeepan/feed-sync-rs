@@ -1,0 +1,54 @@
+[package]
+name = "rust-rss"
+version = "0.1.0"
+edition = "2021"
+description = "RSS feed fetcher with S3/Local storage support"
+
+[dependencies]
+# Async runtime
+tokio = { version = "1", features = ["full"] }
+
+# HTTP client
+reqwest = { version = "0.12", features = ["json"] }
+
+# RSS/Atom parsing
+feed-rs = "2"
+
+# HTML to Markdown conversion
+html2md = "0.2"
+
+# S3 SDK - rust-s3 is simpler and has fewer native deps
+rust-s3 = "0.35"
+
+# Serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+
+# CLI
+clap = { version = "4", features = ["derive"] }
+
+# Environment and config
+dotenvy = "0.15"
+
+# Date/time
+chrono = { version = "0.4", features = ["serde"] }
+
+# Error handling
+anyhow = "1"
+thiserror = "2"
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["json", "env-filter"] }
+
+# Async trait
+async-trait = "0.1"
+
+# URL/slug utilities
+slug = "0.1"
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = 3

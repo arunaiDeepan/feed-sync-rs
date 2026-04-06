@@ -1,0 +1,36 @@
+rss-feeds:
+  - name: Meta-blog
+    feed-link: https://engineering.fb.com/feed/
+
+  - name: Pragmatic-engineer
+    feed-link: https://blog.pragmaticengineer.com/rss/
+
+  - name: Hacker-News
+    feed-link: https://news.ycombinator.com/rss
+
+  - name: Go-Blog
+    feed-link: https://blog.golang.org/feed.atom
+
+  - name: This-Week-in-Rust
+    feed-link: https://this-week-in-rust.org/atom.xml
+
+  - name: Engineering-The-GitHub-Blog
+    feed-link: http://githubengineering.com/atom.xml
+
+  - name: Paloaltonetworks
+    feed-link: https://live.paloaltonetworks.com/twzvq79624/rss/board?board.id=Engineering-Blogs
+
+  - name: AWS-blog
+    feed-link: https://aws.amazon.com/blogs/aws/feed/
+
+  - name: AWS-Machine-Learning
+    feed-link: https://aws.amazon.com/blogs/machine-learning/feed/
+
+  - name: AWS-AI
+    feed-link: https://aws.amazon.com/blogs/ai/feed/
+
+  - name: AWS-Security
+    feed-link: https://aws.amazon.com/blogs/security/feed/
+
+  - name: huggingface
+    feed-link: https://huggingface.co/blog/feed.xml
